@@ -8,7 +8,7 @@
 
 ## About me
 
-I'm a 2nd-year Information Security Systems student at AUES (Almaty, Kazakhstan).Right now I'm focused on **network security and traffic analysis**, and I'm exploring **cloud security** as a longer-term direction.
+I'm a 2nd-year Information Security Systems student at AUES (Almaty, Kazakhstan). Right now I'm focused on **network security and traffic analysis**, and I'm exploring **cloud security** as a longer-term direction.
 
 I learn by building small projects and documenting them, so everything below is hands-on practice.
 
@@ -54,11 +54,12 @@ Kazakh (fluent) · Russian (fluent) · English (B1)
 
 ---
 
+<details>
+<summary><b>Русская версия (нажми, чтобы открыть)</b></summary>
+
 ## Обо мне
 
 Студентка 2 курса специальности «Системы информационной безопасности», АУЭС (Алматы, Казахстан). 
-
-Учусь на практике: делаю небольшие проекты и документирую их.
 
 ### Направления
 
@@ -90,6 +91,8 @@ Kazakh (fluent) · Russian (fluent) · English (B1)
 ### Языки
 
 Казахский (свободно) · русский (свободно) · английский (B1)
+
+</details>
 
 ---
 
