@@ -2,13 +2,20 @@
 
 ![Banner](кот.png)
 
+**Open to internship: looking for a cybersecurity internship in Almaty**
+
 </div>
 
-## 🇬🇧 About me
+## About me
 
-I'm a 2nd-year Information Security Systems student at AUES (Almaty, Kazakhstan). I'm building my path in cybersecurity: right now I'm focused on **network security and traffic analysis**, and I'm exploring **cloud security** as a longer-term direction.
+I'm a 2nd-year Information Security Systems student at AUES (Almaty, Kazakhstan).Right now I'm focused on **network security and traffic analysis**, and I'm exploring **cloud security** as a longer-term direction.
 
 I learn by building small projects and documenting them, so everything below is hands-on practice.
+
+### Career directions
+
+1. **Network security / SOC**: traffic analysis, attack detection (now)
+2. **Cloud security**: next step after solid networking and Linux basics
 
 ### Tech & tools
 
@@ -21,7 +28,7 @@ I learn by building small projects and documenting them, so everything below is 
 
 - **C++**: solid foundation, used in coursework and Arduino labs
 - **Python**: learning, used for traffic analysis
-- **Networking**: CCNA "Introduction to Networks" course, Packet Tracer labs (IP addressing, VLSM, NAT, ARP, IPv6, secure device configuration with SSH)
+- **Networking**: Packet Tracer labs (IP addressing, VLSM, NAT, ARP, IPv6, secure device configuration with SSH)
 - **Linux / Bash**: studying shell and scripting
 
 ### Projects
@@ -30,6 +37,10 @@ I learn by building small projects and documenting them, so everything below is 
 |---------|-------------|
 | [ddos-traffic-analysis](https://github.com/balzannurgazy2007/ddos-traffic-analysis) | DDoS detection in network logs with Python: finds SYN / UDP / HTTP flood in traffic and classifies the attack type. Synthetic data, educational purposes only. |
 
+### Courses & certificates
+
+- **CCNA: Introduction to Networks**, Cisco Networking Academy (Almaty University of Power Engineering & Telecommunications), completed 07 Dec 2026 · [View badge on Credly](https://www.credly.com/badges/a9cec54f-de20-49b2-b6d8-099b36feaa59/public_url)
+
 ### Currently learning
 
 - Python for security tasks
@@ -37,24 +48,37 @@ I learn by building small projects and documenting them, so everything below is 
 - Hands-on practice on TryHackMe
 - Basics of cloud security
 
+### Languages
+
+Kazakh (fluent) · Russian (fluent) · English (B1)
+
 ---
 
-## 🇷🇺 Обо мне
+## Обо мне
 
-Студентка 2 курса специальности «Системы информационной безопасности», АУЭС (Алматы, Казахстан). Развиваюсь в кибербезопасности: сейчас занимаюсь **сетевой безопасностью и анализом трафика**, а **облачную безопасность** рассматриваю как следующее направление.
+Студентка 2 курса специальности «Системы информационной безопасности», АУЭС (Алматы, Казахстан). 
 
 Учусь на практике: делаю небольшие проекты и документирую их.
+
+### Направления
+
+1. **Сетевая безопасность / SOC**: анализ трафика, обнаружение атак (сейчас)
+2. **Облачная безопасность**: следующий шаг после базы по сетям и Linux
 
 ### Технологии
 
 - **C++**: хорошая база, использую в учёбе и лабораторных на Arduino
 - **Python**: изучаю, применяю для анализа трафика
-- **Сети**: курс CCNA «Введение в сети», лабораторные в Packet Tracer (адресация, VLSM, NAT, ARP, IPv6, защита устройств через SSH)
+- **Сети**: лабораторные в Packet Tracer (адресация, VLSM, NAT, ARP, IPv6, защита устройств через SSH)
 - **Linux / Bash**: изучаю командную оболочку и скрипты
 
 ### Проекты
 
 - [ddos-traffic-analysis](https://github.com/balzannurgazy2007/ddos-traffic-analysis): обнаружение DDoS-атак в сетевых логах на Python. Определяет SYN-, UDP- и HTTP-flood. Данные синтетические, проект учебный.
+
+### Курсы и сертификаты
+
+- **CCNA: Introduction to Networks** (Cisco Networking Academy, АУЭС), пройден 07.12.2026 · [бейдж на Credly](https://www.credly.com/badges/a9cec54f-de20-49b2-b6d8-099b36feaa59/public_url)
 
 ### Сейчас изучаю
 
@@ -63,10 +87,14 @@ I learn by building small projects and documenting them, so everything below is 
 - Практику на TryHackMe
 - Основы облачной безопасности
 
+### Языки
+
+Казахский (свободно) · русский (свободно) · английский (B1)
+
 ---
 
 <div align="center">
 
-📍 Almaty, Kazakhstan
+Almaty, Kazakhstan · Telegram: [@kiowuas](https://t.me/kiowuas)
 
 </div>
