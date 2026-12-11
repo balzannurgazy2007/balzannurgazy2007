@@ -6,7 +6,7 @@
 
 </div>
 
-## 🇬🇧 About me
+## About me
 
 I'm a 2nd-year Information Security Systems student at AUES (Almaty, Kazakhstan). Right now I'm focused on **network security and traffic analysis**, and I'm exploring **cloud security** as a longer-term direction.
 
