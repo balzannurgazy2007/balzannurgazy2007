@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](kot.png)
+![Banner](кот.png)
 
 **Open to internship: looking for a cybersecurity internship in Almaty**
 
