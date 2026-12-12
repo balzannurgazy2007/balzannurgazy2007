@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](кот.png)
+![Banner](banner-animated.svg)
 
 **Open to internship: looking for a cybersecurity internship in Almaty**
 
@@ -8,7 +8,7 @@
 
 ## About me
 
-I'm a 2nd-year Information Security Systems student at AUES (Almaty, Kazakhstan). Right now I'm focused on **network security and traffic analysis**, and I'm exploring **cloud security** as a longer-term direction.
+I'm a 2nd-year Information Security Systems student at AUES (Almaty, Kazakhstan). My goal is to become a strong cybersecurity specialist. Right now I'm focused on **network security and traffic analysis**, and I'm exploring **cloud security** as a longer-term direction.
 
 I learn by building small projects and documenting them, so everything below is hands-on practice.
 
@@ -59,7 +59,9 @@ Kazakh (fluent) · Russian (fluent) · English (B1)
 
 ## Обо мне
 
-Студентка 2 курса специальности «Системы информационной безопасности», АУЭС (Алматы, Казахстан). 
+Студентка 2 курса специальности «Системы информационной безопасности», АУЭС (Алматы, Казахстан). Моя цель: стать сильным специалистом по кибербезопасности. Сейчас занимаюсь **сетевой безопасностью и анализом трафика**, а **облачную безопасность** рассматриваю как следующее направление.
+
+Учусь на практике: делаю небольшие проекты и документирую их.
 
 ### Направления
 
